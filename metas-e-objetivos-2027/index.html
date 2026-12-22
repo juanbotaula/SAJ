@@ -28,6 +28,21 @@ h2{font-size:1.7rem;margin-bottom:20px;color:var(--gold)}
 .small{font-size:.85rem;opacity:.75}
 .center{text-align:center}
 footer{padding:32px 0;text-align:center}
+
+html{scroll-behavior:smooth}
+.top{position:sticky;top:0;z-index:10;background:rgba(8,27,53,.96);border-bottom:1px solid rgba(221,181,78,.3)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:12px;padding-bottom:12px;gap:12px}
+.brand{font-weight:800;letter-spacing:.04em}.brand span{color:var(--gold)}
+.btn.sm{padding:10px 18px;font-size:.9rem}
+.fact{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+.fact div{border-left:3px solid var(--gold);padding:4px 0 4px 12px}
+.fact small{display:block;color:var(--gold);text-transform:uppercase;letter-spacing:.1em;font-size:.72rem;font-weight:700}
+.num{font-size:2.4rem;font-weight:800;color:var(--gold);line-height:1}
+details{background:rgba(255,255,255,.06);border:1px solid rgba(221,181,78,.35);border-radius:12px;padding:16px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700}
+details p{margin-top:10px;opacity:.9}
+.lead{max-width:680px;margin:0 auto 28px;text-align:center;opacity:.9}
+h2.c{text-align:center}
 </style>
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
@@ -36,6 +51,11 @@ fbq('track','PageView');
 </script>
 </head>
 <body>
+
+<div class="top"><div class="wrap">
+<div class="brand">FEBRACIS <span>São José dos Campos</span></div>
+<a class="btn sm js-cta" href="https://www.sympla.com.br/evento/sjc---metas-e-objetivos/3673356">Garanta sua participação</a>
+</div></div>
 
 <header class="hero">
 <div class="wrap">
@@ -53,6 +73,30 @@ fbq('track','PageView');
 
 <section class="alt">
 <div class="wrap">
+<div class="fact">
+<div><small>Condução</small>Vinícius Carlos e Ricardo Kuratomi</div>
+<div><small>Datas</small>Sábado 16/01 e domingo 17/01/2027</div>
+<div><small>Horários</small>Sábado a partir das 9h · domingo até as 21h</div>
+<div><small>Local</small>São José dos Campos - SP (endereço em confirmação)</div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<h2>O ano começa com metas. Nem sempre elas chegam até dezembro.</h2>
+<p class="lead" style="text-align:left;margin-left:0">Muita empresa entra em janeiro com vontade de crescer, mas sem um plano que diga por onde começar. Com o tempo, a rotina ocupa o lugar das metas.</p>
+<div class="grid">
+<div class="card"><b>Janeiro</b>Metas em ideias soltas, sem prioridade definida.</div>
+<div class="card"><b>Fevereiro</b>O dia a dia aperta e o plano fica para depois.</div>
+<div class="card"><b>Meio do ano</b>Ninguém lembra bem o que era prioridade.</div>
+<div class="card"><b>Dezembro</b>A pergunta volta: por que não saiu do papel?</div>
+</div>
+</div>
+</section>
+
+<section class="alt">
+<div class="wrap">
 <h2>O que você vai construir</h2>
 <div class="grid">
 <div class="card"><b>1. Clareza de metas</b>Onde sua empresa quer chegar em 2027, de forma objetiva.</div>
@@ -66,26 +110,79 @@ fbq('track','PageView');
 
 <section>
 <div class="wrap">
-<h2>Para quem é</h2>
-<p>Para donos e sócios de empresas que querem começar 2027 com metas claras, prioridades definidas e um plano de ação para colocar em prática.</p>
+<h2>Três pilares da imersão</h2>
+<div class="grid">
+<div class="card"><b>Clareza</b>Enxergar a situação real da empresa e o ponto onde você quer chegar.</div>
+<div class="card"><b>Metas</b>Transformar o desejo de crescer em metas definidas para 2027.</div>
+<div class="card"><b>Plano</b>Sair com um plano de ação por escrito, pronto para colocar em prática.</div>
+</div>
 </div>
 </section>
 
 <section class="alt">
 <div class="wrap">
-<h2>Como funciona</h2>
-<p>Dois dias de imersão presencial em São José dos Campos, conduzida por Vinícius Carlos e Ricardo Kuratomi, diretores da Febracis São José dos Campos.</p>
-<p style="margin-top:12px"><b>Sábado, 16/01/2027</b> (a partir das 9h) e <b>domingo, 17/01/2027</b> (até as 21h).</p>
-<p class="small" style="margin-top:8px">Endereço completo e horários detalhados de cada dia: em confirmação com a equipe Febracis.</p>
+<div class="grid center">
+<div><p class="num">2</p><p>dias de imersão</p></div>
+<div><p class="num">100%</p><p>presencial</p></div>
+<div><p class="num">1</p><p>plano de ação para a sua empresa</p></div>
+</div>
+<p class="center" style="margin-top:28px"><a class="btn js-cta" href="https://www.sympla.com.br/evento/sjc---metas-e-objetivos/3673356">Garanta sua participação</a></p>
 </div>
 </section>
 
 <section>
+<div class="wrap">
+<h2>Quem conduz</h2>
+<p>A imersão é conduzida por <b>Vinícius Carlos</b> e <b>Ricardo Kuratomi</b>, diretores da Febracis São José dos Campos, com a metodologia da Febracis, a maior escola de negócios da América Latina.</p>
+</div>
+</section>
+
+<section class="alt">
+<div class="wrap">
+<h2>Para quem é</h2>
+<p>Para donos, sócios e gestores de empresas que querem começar 2027 com metas claras, prioridades definidas e um plano de ação para colocar em prática. Não é preciso ter um porte específico de empresa para participar.</p>
+</div>
+</section>
+
+<section id="ingresso">
 <div class="wrap center">
-<h2>Investimento</h2>
+<h2 class="c">Investimento</h2>
 <p class="price">R$ 197</p>
 <p>ou até 12x de R$ 20,37 (conforme condição do checkout)</p>
 <p style="margin-top:24px"><a class="btn js-cta" href="https://www.sympla.com.br/evento/sjc---metas-e-objetivos/3673356">Garanta sua participação</a></p>
+<p class="small" style="margin-top:12px">Inscrição e pagamento pela Sympla, plataforma oficial de venda do evento.</p>
+</div>
+</section>
+
+<section class="alt">
+<div class="wrap">
+<h2>Data, horário e local</h2>
+<div class="fact">
+<div><small>Sábado</small>16/01/2027, a partir das 9h</div>
+<div><small>Domingo</small>17/01/2027, até as 21h</div>
+<div><small>Cidade</small>São José dos Campos - SP</div>
+</div>
+<p class="small" style="margin-top:14px">Endereço completo e horários detalhados de cada dia: em confirmação com a equipe Febracis. Quem se inscrever será avisado.</p>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<h2>Perguntas frequentes</h2>
+<details><summary>Como funciona a imersão?</summary><p>São dois dias presenciais em São José dos Campos, com condução de Vinícius Carlos e Ricardo Kuratomi. O foco é construir o plano de crescimento da sua empresa para 2027.</p></details>
+<details><summary>Para quem é?</summary><p>Para donos, sócios e gestores que querem definir metas, prioridades e um plano de ação para 2027.</p></details>
+<details><summary>Preciso ter um faturamento mínimo?</summary><p>Não. Não existe exigência de porte ou faturamento para se inscrever.</p></details>
+<details><summary>O evento garante resultados?</summary><p>O evento entrega um plano de ação para a sua empresa. Ele não garante faturamento, lucro ou a realização de todas as metas, que dependem da execução do plano.</p></details>
+<details><summary>Qual é o endereço e o horário de cada dia?</summary><p>Sábado, 16/01/2027, a partir das 9h, e domingo, 17/01/2027, até as 21h. O endereço completo e a agenda detalhada estão em confirmação com a equipe Febracis.</p></details>
+<details><summary>Como faço minha inscrição e pagamento?</summary><p>Pelo botão "Garanta sua participação". A inscrição é feita na Sympla, com pagamento de R$ 197 ou em até 12x de R$ 20,37, conforme a condição do checkout.</p></details>
+</div>
+</section>
+
+<section class="alt">
+<div class="wrap center">
+<h2 class="c">Comece 2027 com um plano na mão.</h2>
+<p class="lead">Dois dias para definir metas, prioridades e os próximos passos da sua empresa.</p>
+<a class="btn js-cta" href="https://www.sympla.com.br/evento/sjc---metas-e-objetivos/3673356">Quero construir meu plano para 2027</a>
 </div>
 </section>
 
