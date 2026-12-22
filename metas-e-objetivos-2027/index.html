@@ -125,6 +125,44 @@ footer p{max-width:52em}
  .bar .btn{width:100%;min-height:52px}
 }
 @media(max-width:560px){.dir article{grid-template-columns:128px 1fr;gap:18px}.dir b{font-size:1.5rem}body{font-size:16px}.btn{padding:14px 20px;font-size:.95rem}.nav .btn{display:none}.nav .glass{padding:8px 22px}.hero .btn{width:100%}.cal .glass{grid-template-columns:1fr;padding:22px 24px}.cal b{grid-row:auto;font-size:1.5rem;margin-bottom:6px}dd{font-size:.95rem}}
+dialog{border:0;padding:0;margin:auto;width:min(980px,calc(100% - 32px));max-height:calc(100dvh - 32px);border-radius:32px;background:#0A2042;color:var(--mute);overflow:auto;box-shadow:0 0 0 1px var(--line),0 50px 120px -20px #000}
+dialog::backdrop{background:rgba(3,10,21,.82);backdrop-filter:blur(7px)}
+.ck2{display:grid;grid-template-columns:.92fr 1fr;min-height:560px}
+.vit{position:relative;display:flex;flex-direction:column;justify-content:center;padding:44px 40px;background:radial-gradient(80% 60% at 50% 45%,#22559A,transparent),#081B35;overflow:hidden}
+.vit>p{font-size:.92rem;text-align:center;margin-top:22px}
+.ing{position:relative;border-radius:22px;background:linear-gradient(160deg,#FFEDB5,#E2B94F 55%,#C08F2B);color:#1D1605;box-shadow:0 34px 60px -22px rgba(0,0,0,.75);transform:rotate(-2.5deg);transition:transform .5s cubic-bezier(.2,.8,.2,1);-webkit-mask:radial-gradient(circle 13px at 0 66%,transparent 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 13px at 100% 66%,transparent 98%,#000) right/51% 100% no-repeat;mask:radial-gradient(circle 13px at 0 66%,transparent 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 13px at 100% 66%,transparent 98%,#000) right/51% 100% no-repeat}
+.ing .a{padding:26px 28px 24px;min-height:210px}.ing .b{display:flex;justify-content:space-between;gap:16px;padding:24px 28px 26px;border-top:2px dashed rgba(29,22,5,.38);font-size:.86rem;line-height:1.35}
+.ing small{display:block;font-size:.8rem;opacity:.78}
+.ing .b strong{white-space:nowrap}
+.ing strong{color:inherit;font-family:var(--sora);font-size:.98rem}
+.ing .ev{font:700 1.12rem/1.25 var(--sora)}
+.ing .nm{display:block;margin-top:34px;font:700 clamp(1.45rem,2.6vw,1.95rem)/1.12 var(--sora);letter-spacing:-.025em;overflow-wrap:anywhere;min-height:2.24em}
+.ing .nm.v{opacity:.42}
+.ing.ok{transform:rotate(0) scale(1.03)}
+.frm{position:relative;padding:44px 44px 36px;display:flex;flex-direction:column}
+.fx{position:absolute;top:16px;right:16px;width:44px;height:44px;border:0;border-radius:50%;background:rgba(169,197,235,.12);color:var(--ink);font-size:1.5rem;line-height:1;cursor:pointer}
+.pg{display:flex;gap:6px;width:92px;margin-bottom:22px}.pg i{flex:1;height:4px;border-radius:4px;background:rgba(169,197,235,.24)}.pg i.on{background:var(--gold)}
+.frm h2{font-size:1.65rem;padding-right:34px}.frm h2+p{margin-top:8px}
+.frm fieldset{border:0;padding:0;margin:0;min-width:0}
+.frm label.l,.frm legend{display:block;margin:20px 0 8px;padding:0;font-weight:600;font-size:.96rem;color:var(--ink)}
+.frm input[type=text],.frm input[type=tel]{width:100%;height:56px;padding:0 18px;border-radius:14px;border:1.5px solid rgba(169,197,235,.32);background:rgba(6,20,39,.55);color:var(--ink);font:500 1.05rem Inter,sans-serif}
+.frm input::placeholder{color:#8298B5}
+.frm input:focus{outline:0;border-color:var(--gold2);box-shadow:0 0 0 4px rgba(221,181,78,.2)}
+.frm fieldset{margin-top:22px}.frm legend{margin:0 0 10px}
+.op{display:flex;flex-wrap:wrap;gap:8px}.op label{position:relative;cursor:pointer}
+.op input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.op span{display:flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:99px;border:1.5px solid rgba(169,197,235,.32);color:var(--ink);font-size:.93rem}
+.op input:checked+span{background:var(--gold);border-color:var(--gold);color:#1A1405;font-weight:600}
+.op input:focus-visible+span{outline:3px solid var(--gold2);outline-offset:2px}
+.ac{display:flex;gap:12px;margin-top:22px;font-size:.88rem;line-height:1.45;cursor:pointer}.ac input{width:22px;height:22px;flex:none;accent-color:var(--gold)}
+.er{min-height:1.5em;margin-top:12px;color:#FFC2B0;font-size:.92rem}
+.frm .btn{width:100%;border:0;cursor:pointer}.frm .btn[disabled]{opacity:.7;cursor:progress}
+.vt{align-self:center;margin-top:12px;min-height:44px;border:0;background:none;color:var(--mute);font:500 .93rem Inter,sans-serif;text-decoration:underline;cursor:pointer}
+.sg{margin-top:auto;padding-top:18px;font-size:.84rem;text-align:center}
+[hidden]{display:none!important}
+.hp{position:absolute;left:-9999px}
+@media(max-width:900px){dialog{width:100%;max-width:none;height:100dvh;max-height:none;margin:0;border-radius:0}.ck2{grid-template-columns:1fr;min-height:0}.vit{padding:22px 22px 24px}.vit>p{display:none}.ing{transform:none;max-width:460px;width:calc(100% - 52px);margin:0 auto 0 0}.ing .a{padding:16px 20px;min-height:0}.ing .nm{margin-top:10px;font-size:1.3rem;min-height:1.12em}.ing .b{padding:14px 20px 16px;font-size:.8rem;gap:10px}.ing .b strong{font-size:.84rem}.frm{padding:26px 22px 30px}.fx{position:fixed;top:14px;right:12px;z-index:3;background:#17345F}}
+@media(prefers-reduced-motion:reduce){.ing{transition:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 <script>
@@ -148,7 +186,7 @@ fbq('track','PageView');
 <section class="full"><div class="w"><h2>Uma meta avança quando tem <span class="g">prazo, responsável e próximo passo.</span></h2></div></section>
 <section><div class="w"><div class="c"><h2>O plano que você constrói em dois dias</h2><p>Cada etapa prepara a seguinte. No fim, você tem um plano de ação para a sua empresa.</p></div>
 <ol class="steps"><li><i>1</i><h3>Clareza de metas</h3><p>Onde a empresa quer chegar em 2027, de forma objetiva.</p></li><li><i>2</i><h3>Prioridades</h3><p>O que vem primeiro e o que pode esperar.</p></li><li><i>3</i><h3>Barreiras</h3><p>O que hoje impede a empresa de crescer.</p></li><li><i>4</i><h3>Recursos</h3><p>Pessoas, tempo e dinheiro disponíveis.</p></li><li><i>5</i><h3>Plano de ação</h3><p>Os próximos passos, organizados.</p></li></ol>
-<div class="cta"><a class="btn " href="https://www.sympla.com.br/evento/sjc---metas-e-objetivos/3673356">Garanta sua participação</a><p><strong>R$ 197</strong> ou até 12x de R$ 20,37</p></div></div></section>
+<div class="cta"><a class="btn " href="https://www.sympla.com.br/evento/sjc---metas-e-objetivos/3673356">Garanta sua participação</a><p><strong>R$ 197</strong> ou até 12x de R$ 20,37, mais taxas da Sympla</p></div></div></section>
 <section class="pv" id="metodo"><div class="w"><div class="glass"><img src="paulo-vieira.webp" alt="Paulo Vieira" loading="lazy"><div class="tx"><div class="k">Criador do método</div><h2>Paulo Vieira</h2>
 <ul class="ck"><li>Fundador da Febracis, a maior escola de negócios da América Latina.</li><li>Criador do Método CIS, com mais de 2 milhões de pessoas treinadas em 83 países.</li><li>Autor best-seller, referência em desenvolvimento humano no Brasil.</li></ul>
 <p class="n">A imersão usa o método criado por Paulo Vieira e é conduzida por Vinícius Carlos e Ricardo Kuratomi. Paulo Vieira não participa presencialmente.</p></div></div></div></section>
@@ -157,7 +195,7 @@ fbq('track','PageView');
 <article><img src="https://58a79c44-82e9-46af-b8e8-9204f9d44dcc.frame.claudeusercontent.com/_blob/01fbb655d2278959659d90110b759828" alt="Ricardo Kuratomi" loading="lazy"><div><h3>Ricardo Kuratomi</h3><p>Empresário, mentor e conselheiro estratégico. Especialista em gestão, performance empresarial e estratégia de negócios.</p><b>+18 mil</b><p>empresários e profissionais treinados no Brasil e no exterior</p></div></article></div>
 <h2 style="margin-top:76px">Para empresários que querem</h2><ul class="ck"><li>Sair do improviso e começar 2027 com metas claras.</li><li>Decidir o que vem primeiro e o que deixa de consumir a agenda.</li><li>Ter um plano de ação para colocar em prática com a equipe.</li></ul></div></section>
 <section id="ingresso"><div class="w c"><h2>Reserve dois dias para o seu 2027</h2>
-<div class="offer glass"><div><div class="k">Inscrição individual</div><div class="pr"><small>R$</small><span class="g">197</span></div><div>ou até <strong>12x de R$ 20,37</strong> no cartão</div><a class="btn " href="https://www.sympla.com.br/evento/sjc---metas-e-objetivos/3673356">Garanta sua participação</a><div class="n">Pagamento pela Sympla. Parcelamento conforme a condição do checkout.</div></div>
+<div class="offer glass"><div><div class="k">Inscrição individual</div><div class="pr"><small>R$</small><span class="g">197</span></div><div>ou até <strong>12x de R$ 20,37</strong> no cartão</div><a class="btn " href="https://www.sympla.com.br/evento/sjc---metas-e-objetivos/3673356">Garanta sua participação</a><div class="n">Mais taxas da Sympla, conforme a forma de pagamento.</div></div>
 <div><ul class="ck"><li>Dois dias de imersão presencial</li><li>16 e 17 de janeiro de 2027</li><li>Condução de Vinícius Carlos e Ricardo Kuratomi</li><li>Método criado por Paulo Vieira</li><li>Construção do plano de ação da sua empresa</li><li>Na Febracis São José dos Campos</li></ul></div></div></div></section>
 <section style="padding-top:0"><div class="w"><h2>Anote na agenda</h2><div class="agenda"><img src="https://58a79c44-82e9-46af-b8e8-9204f9d44dcc.frame.claudeusercontent.com/_blob/c2db1e85eebcb85417490c469e83632d" alt="Fachada da Febracis em São José dos Campos" loading="lazy"><div class="three"><div class="glass"><div class="k">Sábado</div><h3>16 de janeiro</h3>Início às 9h</div><div class="glass"><div class="k">Domingo</div><h3>17 de janeiro</h3>Encerramento às 21h</div><div class="glass"><div class="k">Local</div><h3>Febracis São José dos Campos</h3>Endereço completo em confirmação</div></div></div></div></section>
 <section style="padding-top:0"><div class="w split"><div><h2>Perguntas frequentes</h2></div><div><details class="glass"><summary>É presencial ou online?</summary><p>Presencial, em São José dos Campos, durante dois dias.</p></details><details class="glass"><summary>Para quem é a imersão?</summary><p>Para empresários, donos e sócios que querem definir metas, prioridades e um plano de ação para 2027.</p></details><details class="glass"><summary>Minha empresa precisa ter um faturamento mínimo?</summary><p>Não. Não há exigência de porte ou faturamento para se inscrever.</p></details><details class="glass"><summary>Paulo Vieira estará presente?</summary><p>Não. Ele é o criador do método. Quem conduz os dois dias são Vinícius Carlos e Ricardo Kuratomi.</p></details><details class="glass"><summary>O evento garante resultado?</summary><p>O evento entrega um plano de ação. Faturamento, lucro e o cumprimento das metas dependem da execução e não são garantidos.</p></details><details class="glass"><summary>Qual é o endereço?</summary><p>O endereço completo está em confirmação com a equipe da Febracis São José dos Campos.</p></details><details class="glass"><summary>Como faço a inscrição e o pagamento?</summary><p>Pela Sympla. São R$ 197 ou até 12x de R$ 20,37, conforme a condição do checkout.</p></details></div></div></section>
@@ -182,6 +220,91 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
 });
+</script>
+<dialog id="insc" aria-labelledby="t1"><div class="ck2">
+<div class="vit"><div class="ing" id="ing"><div class="a"><small id="st">Prévia do seu ingresso</small><div class="ev">Metas e Objetivos 2027</div><span class="nm v" id="nm">Seu nome aqui</span></div><div class="b"><div><small>Data</small><strong>16 e 17 jan 2027</strong></div><div><small>Local</small><strong>Febracis SJC</strong></div><div><small>Valor</small><strong>R$ 197</strong></div></div></div><p>O ingresso oficial chega pela Sympla depois do pagamento.</p></div>
+<form class="frm" id="fm" novalidate><button type="button" class="fx" id="fx" aria-label="Fechar">×</button><div class="pg" aria-hidden="true"><i class="on"></i><i id="p2"></i></div>
+<div id="e1"><h2 id="t1">Em nome de quem fica a inscrição?</h2><p>Leva menos de um minuto.</p>
+<label class="l" for="fn">Nome e sobrenome</label><input type="text" id="fn" autocomplete="name" maxlength="80" placeholder="Como no seu documento">
+<label class="l" for="ft">WhatsApp</label><input type="tel" id="ft" autocomplete="tel-national" inputmode="numeric" maxlength="16" placeholder="(12) 99999-9999"></div>
+<div id="e2" hidden><h2 id="t2" tabindex="-1">Só mais dois toques</h2>
+<fieldset><legend>De onde você vem?</legend><div class="op"><label><input type="radio" name="reg" value="São José dos Campos"><span>São José dos Campos</span></label><label><input type="radio" name="reg" value="Jacareí"><span>Jacareí</span></label><label><input type="radio" name="reg" value="Caçapava"><span>Caçapava</span></label><label><input type="radio" name="reg" value="Taubaté"><span>Taubaté</span></label><label><input type="radio" name="reg" value="Litoral Norte"><span>Litoral Norte</span></label><label><input type="radio" name="reg" value="Grande São Paulo"><span>Grande São Paulo</span></label><label><input type="radio" name="reg" value="Outra cidade"><span>Outra cidade</span></label></div></fieldset>
+<fieldset><legend>Faturamento mensal da empresa <span style="font-weight:400;color:var(--mute)">(opcional)</span></legend><div class="op"><label><input type="radio" name="fat" value="Até R$ 50 mil"><span>Até R$ 50 mil</span></label><label><input type="radio" name="fat" value="R$ 50 a 100 mil"><span>R$ 50 a 100 mil</span></label><label><input type="radio" name="fat" value="R$ 100 a 500 mil"><span>R$ 100 a 500 mil</span></label><label><input type="radio" name="fat" value="Acima de R$ 500 mil"><span>Acima de R$ 500 mil</span></label><label><input type="radio" name="fat" value="Ainda não tenho empresa"><span>Ainda não tenho empresa</span></label></div></fieldset>
+<label class="ac"><input type="checkbox" id="fa"><span>Aceito receber mensagens da Febracis no WhatsApp sobre este evento. <a href="https://febracis.com/politica-de-privacidade/" target="_blank" rel="noopener">Política de privacidade</a></span></label></div>
+<input class="hp" type="text" id="site" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="er" id="er" role="alert"></div><button class="btn" id="bt">Continuar</button><button type="button" class="vt" id="vt" hidden>Voltar</button>
+<p class="sg">R$ 197 à vista ou até 12x de R$ 20,37, mais taxas da Sympla. Pagamento seguro na Sympla.</p></form></div></dialog>
+<script>
+(function () {
+  var FORM_ID = 'b66338f2-3df6-40dd-8a1b-4142a175b8d0';
+  var API = 'https://hsrwxvkubjpbnmcykinn.supabase.co/functions/v1/submit-smart-form';
+  var CHAVE = 'mo27_sjc_cadastro', $ = function (i) { return document.getElementById(i); };
+  var d = $('insc'), q = new URLSearchParams(location.search), destino = '', passo = 1, enviando = false, aberto = 0;
+  if (!d || !d.showModal) return;
+  window.dataLayer = window.dataLayer || [];
+  function ev(n, p) { window.dataLayer.push(Object.assign({ event: n, unidade: 'sjc' }, p || {})); }
+  function px(m, n, p, o) { if (window.fbq) fbq(m, n, p || {}, o || {}); }
+  function lido() { try { return JSON.parse(localStorage.getItem(CHAVE) || 'null'); } catch (e) { return null; } }
+  function nome() { var v = $('fn').value.trim().replace(/\s+/g, ' '), n = $('nm'); n.textContent = v || 'Seu nome aqui'; n.classList.toggle('v', !v); return v; }
+  function fone() { return $('ft').value.replace(/\D/g, '').replace(/^55(?=\d{11}$)/, ''); }
+  function val(n) { var e = d.querySelector('input[name=' + n + ']:checked'); return e ? e.value : ''; }
+  function tela(p) {
+    passo = p; $('e1').hidden = p !== 1; $('e2').hidden = p !== 2; $('vt').hidden = p !== 2;
+    $('p2').classList.toggle('on', p === 2); $('er').textContent = ''; $('bt').textContent = p === 1 ? 'Continuar' : 'Ir para o pagamento';
+    d.setAttribute('aria-labelledby', 't' + p);
+    if (p === 2) $('t2').focus({ preventScroll: true });
+  }
+  function vai() { location.href = destino; }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="sympla.com.br"]');
+    if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    e.preventDefault(); destino = a.href; aberto = Date.now();
+    if (lido()) return vai();
+    tela(1); d.showModal(); document.documentElement.style.overflow = 'hidden';
+    if (matchMedia('(min-width:901px)').matches) $('fn').focus();
+    ev('inscricao_aberta'); px('trackCustom', 'AbriuInscricao_SJC');
+  });
+  d.addEventListener('close', function () { document.documentElement.style.overflow = ''; });
+  d.addEventListener('click', function (e) { if (e.target === d) d.close(); });
+  $('fx').onclick = function () { d.close(); };
+  $('vt').onclick = function () { tela(1); };
+  $('fn').oninput = nome;
+  $('ft').oninput = function () {
+    var n = fone().slice(0, 11), t = n;
+    if (n.length > 2) t = '(' + n.slice(0, 2) + ') ' + n.slice(2);
+    if (n.length > 6) t = '(' + n.slice(0, 2) + ') ' + n.slice(2, n.length > 10 ? 7 : 6) + '-' + n.slice(n.length > 10 ? 7 : 6);
+    this.value = t;
+  };
+  $('fm').addEventListener('input', function () { $('er').textContent = ''; });
+  function erro(m, c) { $('er').textContent = m; if (c) $(c).focus(); }
+  $('fm').onsubmit = function (e) {
+    e.preventDefault(); if (enviando) return;
+    var n = nome(), f = fone();
+    if (passo === 1) {
+      if (n.split(' ').length < 2 || n.length < 5) return erro('Escreva seu nome e sobrenome.', 'fn');
+      if (!/^[1-9][1-9]9\d{8}$/.test(f)) return erro('Confira o WhatsApp: DDD e 9 dígitos.', 'ft');
+      return tela(2);
+    }
+    var reg = val('reg'), fat = val('fat'), ok = $('fa').checked;
+    if (!reg) return erro('Escolha a sua região.');
+    enviando = true; $('bt').disabled = true; $('bt').textContent = 'Abrindo o pagamento...'; $('er').textContent = '';
+    $('ing').classList.add('ok'); $('st').textContent = 'Falta só o pagamento';
+    if ($('site').value || Date.now() - aberto < 2500) return setTimeout(vai, 900);
+    var id = 'mo27-' + Date.now() + '-' + Math.random().toString(36).slice(2, 8), alto = /100 a 500|Acima/.test(fat);
+    var nota = 'Metas e Objetivos 2027 SJC. Cadastro na página, antes do pagamento na Sympla (compra ainda NÃO confirmada). Região: ' + reg + '. Faturamento mensal: ' + (fat || 'não informado') + '. Aceite de WhatsApp: ' + (ok ? 'SIM' : 'NÃO') + '.';
+    var u = function (k) { return (q.get(k) || '').slice(0, 120) || null; };
+    var corpo = { form_id: FORM_ID, page_url: location.origin + location.pathname, referrer: document.referrer.split('?')[0] || null,
+      utm_source: u('utm_source'), utm_medium: u('utm_medium'), utm_campaign: u('utm_campaign'), utm_content: u('utm_content'), utm_term: u('utm_term'),
+      payload: { name: n, phone: '55' + f, notes: nota, regiao: reg, faturamento: fat || null, aceite_whatsapp: ok, aceite_em: ok ? new Date().toISOString() : null, produto: 'Metas e Objetivos 2027 SJC' } };
+    ev('cadastro_inscricao', { regiao: reg }); px('track', 'CompleteRegistration', { content_name: 'Metas e Objetivos 2027 SJC', value: 197, currency: 'BRL' }, { eventID: id });
+    if (alto) px('trackCustom', 'LeadQualificado_SJC', {}, { eventID: id + '-q' });
+    var foi = false, segue = function () { if (!foi) { foi = true; setTimeout(vai, 500); } };
+    fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(corpo), keepalive: true })
+      .then(function (r) { if (r.ok) { try { localStorage.setItem(CHAVE, JSON.stringify({ em: Date.now() })); } catch (x) {} } segue(); }).catch(segue);
+    setTimeout(segue, 4000);
+  };
+  window.addEventListener('pageshow', function (e) { if (e.persisted) { enviando = false; $('bt').disabled = false; d.close(); } });
+})();
 </script>
 </body>
 </html>
