@@ -35,7 +35,10 @@ section{position:relative;padding:clamp(76px,10vw,132px) 0}
 .hero .t{position:relative;z-index:2;width:min(610px,54%);min-height:690px;padding:140px 0 60px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
 h1{font-size:clamp(2.1rem,4.1vw,3.3rem);line-height:1.1;font-weight:700;letter-spacing:-.03em}
 .hero p{margin:22px 0 34px;font-size:1.2rem}
-.hero img{position:absolute;z-index:1;right:-120px;top:52px;width:690px;height:690px}
+.hero .alvo{opacity:.6;position:absolute;z-index:1;right:-120px;top:52px;width:690px;height:690px}
+.duo{position:absolute;z-index:2;right:-50px;bottom:98px;width:600px;aspect-ratio:600/548}
+.duo img{position:absolute;bottom:0;width:61.7%;height:100%;object-fit:cover;object-position:50% 40%;mix-blend-mode:lighten;-webkit-mask:linear-gradient(90deg,transparent,#000 17%,#000 84%,transparent),linear-gradient(transparent 4%,#000 30%,#000 80%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent,#000 17%,#000 84%,transparent) intersect,linear-gradient(transparent 4%,#000 30%,#000 80%,transparent)}
+.duo img:first-child{left:0}.duo img:last-child{right:0}
 .facts{position:relative;z-index:3;display:grid;grid-template-columns:1.25fr 1.15fr 1.1fr 1fr;background:rgba(12,34,65,.94)}
 .facts div{padding:24px 26px}.facts div+div{border-left:1px solid var(--line)}
 dt,.k{font-size:.88rem;color:#8FB4E6}
@@ -61,15 +64,16 @@ dd{margin:4px 0 0;font:600 1.04rem/1.35 var(--sora);color:var(--ink)}
 .cta{margin-top:60px;text-align:center}.cta p{margin-top:16px}
 .lite{background:radial-gradient(50% 90% at 92% 10%,#FFF3D2,transparent),#EEF1F6;color:#46556B}
 .lite h2,.lite h3,.lite strong{color:var(--navy)}
-.lite .two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,84px)}
-.lite .two>div>p{margin-top:18px}
-.who{margin-top:30px;border-top:1px solid #C9D2E0}
-.who li{padding:20px 0;border-bottom:1px solid #C9D2E0}
-.who{list-style:none;padding:0}
-.who h3{font-size:1.6rem;letter-spacing:-.02em}
+.dir{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:44px}
+.dir article{display:grid;grid-template-columns:200px 1fr;gap:26px;align-items:start}
+.dir img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 45%;border-radius:20px;background:#1a1f2b}
+.dir h3{font-size:1.5rem;letter-spacing:-.02em}.dir p{margin-top:8px;font-size:.98rem;line-height:1.55}
+.dir b{display:block;margin-top:14px;font:700 1.9rem/1 var(--sora);color:#94690C}
+.lite .ck{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0 32px}
+.lite h2+.ck{margin-top:18px}
 .ck{list-style:none;padding:0;margin-top:26px}
 .ck li{position:relative;padding:14px 0 14px 40px}
-.ck li+li{border-top:1px solid var(--line)}.lite .ck li+li{border-color:#D5DCE7}
+.ck li+li{border-top:1px solid var(--line)}.lite .ck li+li{border:0}
 .ck li::before{content:"";position:absolute;left:4px;top:19px;width:15px;height:8px;border:solid var(--gold);border-width:0 0 3px 3px;transform:rotate(-45deg)}
 .lite .ck li::before{border-color:#B8871C}
 .offer{display:grid;grid-template-columns:1fr 1fr;max-width:1000px;margin:52px auto 0;overflow:hidden;border-radius:32px;text-align:left}
@@ -80,7 +84,8 @@ dd{margin:4px 0 0;font:600 1.04rem/1.35 var(--sora);color:var(--ink)}
 .pr small{font-size:1.5rem;letter-spacing:0;color:var(--mute);margin-top:14px}
 .offer .btn{width:100%;margin:30px 0 16px}
 .n{font-size:.92rem}
-.three{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
+.agenda{display:grid;grid-template-columns:1fr 1.15fr;gap:16px;margin-top:44px}.agenda>img{width:100%;height:100%;min-height:330px;object-fit:cover;object-position:50% 72%;border-radius:26px}
+.three{display:grid;gap:16px}
 .three .glass{padding:30px}
 .three h3{font-size:1.45rem;margin:6px 0 8px;letter-spacing:-.015em}
 details{padding:0 28px;margin-bottom:12px}
@@ -98,8 +103,9 @@ footer p{max-width:52em}
 .bar{display:none}
 @media(max-width:900px){
  .hero .t{width:100%;min-height:0;padding:112px 0 0}
- .hero img{position:relative;right:auto;top:auto;display:block;width:min(500px,112%);height:auto;margin:-6px auto -40px;left:50%;transform:translateX(-50%)}
- .facts,.lite .two,.offer,.split{grid-template-columns:1fr}
+ .hero .alvo{right:50%;top:auto;bottom:210px;transform:translateX(50%);width:min(440px,110vw);height:auto}
+ .duo{position:relative;right:auto;bottom:auto;width:min(480px,calc(100% + 30px));margin:22px auto -26px;left:50%;transform:translateX(-50%)}
+ .dir,.lite .ck,.agenda,.offer,.split{grid-template-columns:1fr}
  .facts{grid-template-columns:1fr 1fr}.facts div{padding:18px}.facts div+div{border:0}.facts div:nth-child(even){border-left:1px solid var(--line)}.facts div:nth-child(n+3){border-top:1px solid var(--line)}
  .split>:first-child{position:static}
  .steps{grid-template-columns:1fr;gap:30px;margin-top:44px}
@@ -112,7 +118,7 @@ footer p{max-width:52em}
  .bar{display:block;position:fixed;z-index:20;left:0;right:0;bottom:0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(6,20,39,.95);border-top:1px solid var(--line)}
  .bar .btn{width:100%;min-height:52px}
 }
-@media(max-width:560px){body{font-size:16px}.btn{padding:14px 20px;font-size:.95rem}.nav .btn{display:none}.nav .glass{padding:14px 24px}.hero .btn{width:100%}.cal .glass{grid-template-columns:1fr;padding:22px 24px}.cal b{grid-row:auto;font-size:1.5rem;margin-bottom:6px}dd{font-size:.95rem}}
+@media(max-width:560px){.dir article{grid-template-columns:128px 1fr;gap:18px}.dir b{font-size:1.5rem}body{font-size:16px}.btn{padding:14px 20px;font-size:.95rem}.nav .btn{display:none}.nav .glass{padding:14px 24px}.hero .btn{width:100%}.cal .glass{grid-template-columns:1fr;padding:22px 24px}.cal b{grid-row:auto;font-size:1.5rem;margin-bottom:6px}dd{font-size:.95rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 <script>
@@ -127,8 +133,9 @@ fbq('track','PageView');
 <section class="hero"><div class="w">
 <div class="t"><h1>Construa em dois dias o <span class="g">plano de crescimento da sua empresa</span> para 2027.</h1>
 <p>Com a maior escola de negócios da América Latina.</p><a class="btn " href="https://www.sympla.com.br/evento/sjc---metas-e-objetivos/3673356">Quero construir meu plano para 2027</a></div>
-<img src="alvo.webp" width="1200" height="1200" alt="Alvo com os doze meses do ano e uma flecha dourada no centro" fetchpriority="high">
-<dl class="facts glass"><div><dt>Quem conduz</dt><dd>Vinícius Carlos e Ricardo Kuratomi</dd></div><div><dt>Data</dt><dd>16 e 17 de janeiro de 2027</dd></div><div><dt>Horário</dt><dd>Sábado, a partir das 9h. Domingo, até as 21h</dd></div><div><dt>Local</dt><dd>São José dos Campos, SP</dd></div></dl>
+<img class="alvo" src="alvo.webp" width="1200" height="1200" alt="">
+<div class="duo"><img src="https://58a79c44-82e9-46af-b8e8-9204f9d44dcc.frame.claudeusercontent.com/_blob/5a3b6df46823a617e3d1734d90dbc08f" alt="Vinícius Carlos" fetchpriority="high"><img src="https://58a79c44-82e9-46af-b8e8-9204f9d44dcc.frame.claudeusercontent.com/_blob/01fbb655d2278959659d90110b759828" alt="Ricardo Kuratomi" fetchpriority="high"></div>
+<dl class="facts glass"><div><dt>Quem conduz</dt><dd>Vinícius Carlos e Ricardo Kuratomi</dd></div><div><dt>Data</dt><dd>16 e 17 de janeiro de 2027</dd></div><div><dt>Horário</dt><dd>Sábado, a partir das 9h. Domingo, até as 21h</dd></div><div><dt>Local</dt><dd>Febracis São José dos Campos</dd></div></dl>
 </div></section>
 <section><div class="w split"><div><h2>Como um ano sem plano costuma passar</h2><p>A vontade de crescer estava lá em janeiro. Faltou transformar em meta, prazo e responsável.</p></div>
 <div class="cal"><div class="glass"><b>Jan</b><h3>“Este ano a empresa cresce.”</h3><p>Quanto, em que prazo e com quem ficou na cabeça do dono.</p></div><div class="glass"><b>Abr</b><h3>A operação tomou a agenda.</h3><p>Cliente, equipe e caixa pedem resposta hoje. A meta pode esperar.</p></div><div class="glass"><b>Ago</b><h3>Tudo virou prioridade.</h3><p>A equipe trabalha muito, cada um em uma direção.</p></div><div class="glass"><b>Dez</b><h3>O balanço vem sem comparação.</h3><p>Sem meta escrita, fica difícil dizer se o ano foi bom.</p></div></div></div></section>
@@ -136,13 +143,15 @@ fbq('track','PageView');
 <section><div class="w"><div class="c"><h2>O plano que você constrói em dois dias</h2><p>Cada etapa prepara a seguinte. No fim, você tem um plano de ação para a sua empresa.</p></div>
 <ol class="steps"><li><i>1</i><h3>Clareza de metas</h3><p>Onde a empresa quer chegar em 2027, de forma objetiva.</p></li><li><i>2</i><h3>Prioridades</h3><p>O que vem primeiro e o que pode esperar.</p></li><li><i>3</i><h3>Barreiras</h3><p>O que hoje impede a empresa de crescer.</p></li><li><i>4</i><h3>Recursos</h3><p>Pessoas, tempo e dinheiro disponíveis.</p></li><li><i>5</i><h3>Plano de ação</h3><p>Os próximos passos, organizados.</p></li></ol>
 <div class="cta"><a class="btn " href="https://www.sympla.com.br/evento/sjc---metas-e-objetivos/3673356">Garanta sua participação</a><p><strong>R$ 197</strong> ou até 12x de R$ 20,37</p></div></div></section>
-<section class="lite"><div class="w two"><div><h2>Quem conduz a imersão</h2><ul class="who"><li><h3>Vinícius Carlos</h3>Diretor da Febracis São José dos Campos</li><li><h3>Ricardo Kuratomi</h3>Diretor da Febracis São José dos Campos</li></ul></div>
-<div><h2>Para quem é</h2><ul class="ck"><li><strong>Donos e sócios</strong> que querem começar 2027 com metas claras.</li><li><strong>Gestores</strong> que precisam alinhar a equipe em torno das mesmas prioridades.</li><li><strong>Empresas de qualquer porte</strong> que querem um plano de ação para colocar em prática.</li></ul></div></div></section>
+<section class="lite"><div class="w"><h2>Quem conduz a imersão</h2>
+<div class="dir"><article><img src="https://58a79c44-82e9-46af-b8e8-9204f9d44dcc.frame.claudeusercontent.com/_blob/5a3b6df46823a617e3d1734d90dbc08f" alt="Vinícius Carlos" loading="lazy"><div><h3>Vinícius Carlos</h3><p>Empresário, mentor e conselheiro estratégico. Especialista em construção de times, liderança e vendas.</p><b>+13 anos</b><p>de experiência em expansão de mercados e gestão de equipes</p></div></article>
+<article><img src="https://58a79c44-82e9-46af-b8e8-9204f9d44dcc.frame.claudeusercontent.com/_blob/01fbb655d2278959659d90110b759828" alt="Ricardo Kuratomi" loading="lazy"><div><h3>Ricardo Kuratomi</h3><p>Empresário, mentor e conselheiro estratégico. Especialista em gestão, performance empresarial e estratégia de negócios.</p><b>+18 mil</b><p>empresários e profissionais treinados no Brasil e no exterior</p></div></article></div>
+<h2 style="margin-top:76px">Para empresários que querem</h2><ul class="ck"><li>Sair do improviso e começar 2027 com metas claras.</li><li>Decidir o que vem primeiro e o que deixa de consumir a agenda.</li><li>Ter um plano de ação para colocar em prática com a equipe.</li></ul></div></section>
 <section id="ingresso"><div class="w c"><h2>Reserve dois dias para o seu 2027</h2>
 <div class="offer glass"><div><div class="k">Inscrição individual</div><div class="pr"><small>R$</small><span class="g">197</span></div><div>ou até <strong>12x de R$ 20,37</strong> no cartão</div><a class="btn " href="https://www.sympla.com.br/evento/sjc---metas-e-objetivos/3673356">Garanta sua participação</a><div class="n">Pagamento pela Sympla. Parcelamento conforme a condição do checkout.</div></div>
-<div><ul class="ck"><li>Dois dias de imersão presencial</li><li>16 e 17 de janeiro de 2027</li><li>Condução de Vinícius Carlos e Ricardo Kuratomi</li><li>Construção do plano de ação da sua empresa</li><li>São José dos Campos, SP</li></ul></div></div></div></section>
-<section style="padding-top:0"><div class="w"><h2>Anote na agenda</h2><div class="three"><div class="glass"><div class="k">Sábado</div><h3>16 de janeiro</h3>Início às 9h</div><div class="glass"><div class="k">Domingo</div><h3>17 de janeiro</h3>Encerramento às 21h</div><div class="glass"><div class="k">Local</div><h3>São José dos Campos</h3>Endereço completo em confirmação</div></div></div></section>
-<section style="padding-top:0"><div class="w split"><div><h2>Perguntas frequentes</h2></div><div><details class="glass"><summary>É presencial ou online?</summary><p>Presencial, em São José dos Campos, durante dois dias.</p></details><details class="glass"><summary>Para quem é a imersão?</summary><p>Para donos, sócios e gestores que querem definir metas, prioridades e um plano de ação para 2027.</p></details><details class="glass"><summary>Minha empresa precisa ter um faturamento mínimo?</summary><p>Não. Não há exigência de porte ou faturamento para se inscrever.</p></details><details class="glass"><summary>O evento garante resultado?</summary><p>O evento entrega um plano de ação. Faturamento, lucro e o cumprimento das metas dependem da execução e não são garantidos.</p></details><details class="glass"><summary>Qual é o endereço?</summary><p>O endereço completo está em confirmação com a equipe da Febracis São José dos Campos.</p></details><details class="glass"><summary>Como faço a inscrição e o pagamento?</summary><p>Pela Sympla. São R$ 197 ou até 12x de R$ 20,37, conforme a condição do checkout.</p></details></div></div></section>
+<div><ul class="ck"><li>Dois dias de imersão presencial</li><li>16 e 17 de janeiro de 2027</li><li>Condução de Vinícius Carlos e Ricardo Kuratomi</li><li>Construção do plano de ação da sua empresa</li><li>Na Febracis São José dos Campos</li></ul></div></div></div></section>
+<section style="padding-top:0"><div class="w"><h2>Anote na agenda</h2><div class="agenda"><img src="https://58a79c44-82e9-46af-b8e8-9204f9d44dcc.frame.claudeusercontent.com/_blob/c2db1e85eebcb85417490c469e83632d" alt="Fachada da Febracis em São José dos Campos" loading="lazy"><div class="three"><div class="glass"><div class="k">Sábado</div><h3>16 de janeiro</h3>Início às 9h</div><div class="glass"><div class="k">Domingo</div><h3>17 de janeiro</h3>Encerramento às 21h</div><div class="glass"><div class="k">Local</div><h3>Febracis São José dos Campos</h3>Endereço completo em confirmação</div></div></div></div></section>
+<section style="padding-top:0"><div class="w split"><div><h2>Perguntas frequentes</h2></div><div><details class="glass"><summary>É presencial ou online?</summary><p>Presencial, em São José dos Campos, durante dois dias.</p></details><details class="glass"><summary>Para quem é a imersão?</summary><p>Para empresários, donos e sócios que querem definir metas, prioridades e um plano de ação para 2027.</p></details><details class="glass"><summary>Minha empresa precisa ter um faturamento mínimo?</summary><p>Não. Não há exigência de porte ou faturamento para se inscrever.</p></details><details class="glass"><summary>O evento garante resultado?</summary><p>O evento entrega um plano de ação. Faturamento, lucro e o cumprimento das metas dependem da execução e não são garantidos.</p></details><details class="glass"><summary>Qual é o endereço?</summary><p>O endereço completo está em confirmação com a equipe da Febracis São José dos Campos.</p></details><details class="glass"><summary>Como faço a inscrição e o pagamento?</summary><p>Pela Sympla. São R$ 197 ou até 12x de R$ 20,37, conforme a condição do checkout.</p></details></div></div></section>
 <section class="fim"><div class="w c"><h2>Comece 2027 com <span class="g">um plano na mão.</span></h2><p>Dois dias para definir metas, prioridades e os próximos passos da sua empresa.</p><a class="btn " href="https://www.sympla.com.br/evento/sjc---metas-e-objetivos/3673356">Quero construir meu plano para 2027</a></div></section>
 </main>
 <footer><div class="w"><p>O evento entrega um plano de ação para a sua empresa. Não garante faturamento, lucro ou a realização de todas as metas.</p><p>Febracis São José dos Campos<br>CNPJ 49.836.998/0001-58</p></div></footer>
