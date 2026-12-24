@@ -248,7 +248,7 @@ document.addEventListener('DOMContentLoaded', function () {
   var FORM_ID = 'b66338f2-3df6-40dd-8a1b-4142a175b8d0';
   var API = 'https://hsrwxvkubjpbnmcykinn.supabase.co/functions/v1/submit-smart-form';
   var CHAVE = 'mo27_sjc_cadastro', $ = function (i) { return document.getElementById(i); };
-  var d = $('insc'), q = new URLSearchParams(location.search), destino = '', passo = 1, enviando = false, aberto = 0;
+  var d = $('insc'), q = new URLSearchParams(location.search), destino = '', passo = 1, enviando = false, aberto = 0, codigo = '';
   if (!d || !d.show) return;
   var fundo = [], volta = null;
   window.dataLayer = window.dataLayer || [];
@@ -270,6 +270,8 @@ document.addEventListener('DOMContentLoaded', function () {
       var v = localStorage.getItem('_dnv');
       if (v && navigator.sendBeacon) navigator.sendBeacon('https://hsrwxvkubjpbnmcykinn.supabase.co/functions/v1/page-track', JSON.stringify({ k: 'pk_6286abe992ba494383657891', v: v, t: sessionStorage.getItem('_dnt') || undefined, u: location.origin + location.pathname, s: 0, a: 0, c: true }));
     } catch (e) {}
+    var c = codigo || (lido() || {}).cod;
+    if (c) try { var l = new URL(destino); l.searchParams.set('utm_term', c); destino = l.toString(); } catch (e) {}
     location.href = destino;
   }
   document.addEventListener('click', function (e) {
@@ -309,17 +311,18 @@ document.addEventListener('DOMContentLoaded', function () {
     enviando = true; $('bt').disabled = true; $('bt').textContent = 'Abrindo o pagamento...'; $('er').textContent = '';
     $('ing').classList.add('ok'); $('st').textContent = 'Falta só o pagamento';
     if ($('site').value || Date.now() - aberto < 2500) return setTimeout(vai, 900);
+    codigo = 'mo27' + Date.now().toString(36) + Math.random().toString(36).slice(2, 10);
     var id = 'mo27-' + Date.now() + '-' + Math.random().toString(36).slice(2, 8), alto = /100 a 500|Acima/.test(fat);
     var nota = 'Metas e Objetivos 2027 SJC. Cadastro na página, antes do pagamento na Sympla (compra ainda NÃO confirmada). Região: ' + reg + '. Faturamento mensal: ' + (fat || 'não informado') + '. Aceite de WhatsApp: ' + (ok ? 'SIM' : 'NÃO') + '.';
     var u = function (k) { return (q.get(k) || '').slice(0, 120) || null; };
     var corpo = { form_id: FORM_ID, visitor_id: dy('getVisitorId'), session_id: dy('getSessionId'), page_url: location.origin + location.pathname, referrer: document.referrer.split('?')[0] || null,
       utm_source: u('utm_source'), utm_medium: u('utm_medium'), utm_campaign: u('utm_campaign'), utm_content: u('utm_content'), utm_term: u('utm_term'),
-      payload: { origem: 'pre_checkout', name: n, phone: '55' + f, notes: nota, regiao: reg, faturamento: fat || null, aceite_whatsapp: ok, aceite_em: ok ? new Date().toISOString() : null, produto: 'Metas e Objetivos 2027 SJC' } };
+      payload: { origem: 'pre_checkout', codigo: codigo, name: n, phone: '55' + f, notes: nota, regiao: reg, faturamento: fat || null, aceite_whatsapp: ok, aceite_em: ok ? new Date().toISOString() : null, produto: 'Metas e Objetivos 2027 SJC' } };
     ev('cadastro_inscricao', { regiao: reg }); px('track', 'CompleteRegistration', { content_name: 'Metas e Objetivos 2027 SJC', value: 197, currency: 'BRL' }, { eventID: id });
     if (alto) px('trackCustom', 'LeadQualificado_SJC', {}, { eventID: id + '-q' });
     var foi = false, segue = function () { if (!foi) { foi = true; setTimeout(vai, 500); } };
     fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(corpo), keepalive: true })
-      .then(function (r) { if (r.ok) { try { localStorage.setItem(CHAVE, JSON.stringify({ em: Date.now() })); } catch (x) {} } segue(); }).catch(segue);
+      .then(function (r) { if (r.ok) { try { localStorage.setItem(CHAVE, JSON.stringify({ em: Date.now(), cod: codigo })); } catch (x) {} } segue(); }).catch(segue);
     setTimeout(segue, 4000);
   };
   function retoma() {
