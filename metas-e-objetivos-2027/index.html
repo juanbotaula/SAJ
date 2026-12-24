@@ -165,12 +165,19 @@ dialog[open]{position:fixed;inset:0;height:fit-content;z-index:1000}#vl{position
 @media(max-width:900px){dialog[open]{height:100dvh}dialog{width:100%;max-width:none;height:100dvh;max-height:none;margin:0;border-radius:0}.ck2{grid-template-columns:1fr;min-height:0}.vit{padding:22px 22px 24px}.vit>p{display:none}.ing{transform:none;max-width:460px;width:calc(100% - 52px);margin:0 auto 0 0}.ing .a{padding:16px 20px;min-height:0}.ing .nm{margin-top:10px;font-size:1.3rem;min-height:1.12em}.ing .b{padding:14px 20px 16px;font-size:.8rem;gap:10px}.ing .b strong{font-size:.84rem}.frm{padding:26px 22px 30px}.fx{position:fixed;top:14px;right:12px;z-index:3;background:#17345F}}
 @media(prefers-reduced-motion:reduce){.ing{transition:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.sg.s2{text-align:left;margin:16px 0 0}.sg.s2,#e2:not([hidden])~.sg{display:none}#e2:not([hidden])~.sg.s2{display:block}</style>
+.sg.s2{text-align:left;margin:16px 0 0}.sg.s2,#e2:not([hidden])~.sg{display:none}#e2:not([hidden])~.sg.s2{display:block}.ret{position:fixed;z-index:21;right:24px;bottom:24px;max-width:400px;padding:20px 22px;border-radius:18px;background:#0A1F42;border:1px solid var(--gold);box-shadow:0 18px 50px rgba(0,0,0,.45);font-size:15px;line-height:1.5}
+.ret[hidden]{display:none}.ret p{margin:0}.ret strong{display:block;font-family:var(--sora);font-size:17px}.ret>div{display:flex;align-items:center;gap:14px;margin-top:14px}.ret .btn{min-height:46px;padding:0 20px;font-size:15px}
+.ret button{background:none;border:0;color:var(--ink);font:inherit;text-decoration:underline;text-underline-offset:3px;min-height:46px;padding:0 6px;cursor:pointer}
+@media(max-width:900px){.ret{left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));max-width:none}.ret:not([hidden])+.bar{display:none}}
+</style>
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
 fbq('init','634487579199808');
 fbq('track','PageView');
 </script>
+<!-- Dynamus: origem do visitante e leitura da página -->
+<script async src="https://hsrwxvkubjpbnmcykinn.supabase.co/functions/v1/dynamus-tracking?k=dyn_dX2_mjL9x-7hFSwWg21uHqT9vdL2ABbi"></script>
+<script async src="https://hsrwxvkubjpbnmcykinn.supabase.co/functions/v1/page-track?k=pk_6286abe992ba494383657891&js=1"></script>
 </head>
 <body>
 <div class="nav"><div class="w"><div class="glass"><div class="brand"><img src="logo-febracis.png" alt="Febracis Escola de Negócios"><small>São José dos Campos</small></div><a class="btn s" href="https://www.sympla.com.br/evento/sjc---metas-e-objetivos/3673356">Garanta sua participação</a></div></div></div>
@@ -203,6 +210,7 @@ fbq('track','PageView');
 <section class="fim"><div class="w c"><h2>Comece 2027 com <span class="g">um plano na mão.</span></h2><p>Dois dias para definir metas, prioridades e os próximos passos da sua empresa.</p><a class="btn " href="https://www.sympla.com.br/evento/sjc---metas-e-objetivos/3673356">Quero construir meu plano para 2027</a></div></section>
 </main>
 <footer><div class="w"><p>O evento entrega um plano de ação para a sua empresa. Não garante faturamento, lucro ou a realização de todas as metas.</p><p>Febracis São José dos Campos<br>CNPJ 49.836.998/0001-58</p></div></footer>
+<div class="ret" id="ret" role="region" aria-label="Retomar inscrição" hidden><p><strong>Sua inscrição ficou pela metade?</strong> Se ainda não pagou, dá para continuar de onde parou.</p><div><a class="btn" id="rtv" href="https://www.sympla.com.br/evento/sjc---metas-e-objetivos/3673356">Ir para o pagamento</a><button type="button" id="rtx">Já paguei</button></div></div>
 <div class="bar"><a class="btn " href="https://www.sympla.com.br/evento/sjc---metas-e-objetivos/3673356">Garanta sua participação</a></div>
 <script>
 document.addEventListener('DOMContentLoaded', function () {
@@ -246,6 +254,7 @@ document.addEventListener('DOMContentLoaded', function () {
   window.dataLayer = window.dataLayer || [];
   function ev(n, p) { window.dataLayer.push(Object.assign({ event: n, unidade: 'sjc' }, p || {})); }
   function px(m, n, p, o) { if (window.fbq) fbq(m, n, p || {}, o || {}); }
+  function dy(f) { try { return window.__dynamus[f]() || null; } catch (e) { return null; } }
   function lido() { try { return JSON.parse(localStorage.getItem(CHAVE) || 'null'); } catch (e) { return null; } }
   function nome() { var v = $('fn').value.trim().replace(/\s+/g, ' '), n = $('nm'); n.textContent = v || 'Seu nome aqui'; n.classList.toggle('v', !v); return v; }
   function fone() { return $('ft').value.replace(/\D/g, '').replace(/^55(?=\d{11}$)/, ''); }
@@ -256,7 +265,13 @@ document.addEventListener('DOMContentLoaded', function () {
     d.setAttribute('aria-labelledby', 't' + p);
     if (p === 2) $('t2').focus({ preventScroll: true });
   }
-  function vai() { location.href = destino; }
+  function vai() {
+    try {
+      var v = localStorage.getItem('_dnv');
+      if (v && navigator.sendBeacon) navigator.sendBeacon('https://hsrwxvkubjpbnmcykinn.supabase.co/functions/v1/page-track', JSON.stringify({ k: 'pk_6286abe992ba494383657891', v: v, t: sessionStorage.getItem('_dnt') || undefined, u: location.origin + location.pathname, s: 0, a: 0, c: true }));
+    } catch (e) {}
+    location.href = destino;
+  }
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href*="sympla.com.br"]');
     if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
@@ -297,9 +312,9 @@ document.addEventListener('DOMContentLoaded', function () {
     var id = 'mo27-' + Date.now() + '-' + Math.random().toString(36).slice(2, 8), alto = /100 a 500|Acima/.test(fat);
     var nota = 'Metas e Objetivos 2027 SJC. Cadastro na página, antes do pagamento na Sympla (compra ainda NÃO confirmada). Região: ' + reg + '. Faturamento mensal: ' + (fat || 'não informado') + '. Aceite de WhatsApp: ' + (ok ? 'SIM' : 'NÃO') + '.';
     var u = function (k) { return (q.get(k) || '').slice(0, 120) || null; };
-    var corpo = { form_id: FORM_ID, page_url: location.origin + location.pathname, referrer: document.referrer.split('?')[0] || null,
+    var corpo = { form_id: FORM_ID, visitor_id: dy('getVisitorId'), session_id: dy('getSessionId'), page_url: location.origin + location.pathname, referrer: document.referrer.split('?')[0] || null,
       utm_source: u('utm_source'), utm_medium: u('utm_medium'), utm_campaign: u('utm_campaign'), utm_content: u('utm_content'), utm_term: u('utm_term'),
-      payload: { name: n, phone: '55' + f, notes: nota, regiao: reg, faturamento: fat || null, aceite_whatsapp: ok, aceite_em: ok ? new Date().toISOString() : null, produto: 'Metas e Objetivos 2027 SJC' } };
+      payload: { origem: 'pre_checkout', name: n, phone: '55' + f, notes: nota, regiao: reg, faturamento: fat || null, aceite_whatsapp: ok, aceite_em: ok ? new Date().toISOString() : null, produto: 'Metas e Objetivos 2027 SJC' } };
     ev('cadastro_inscricao', { regiao: reg }); px('track', 'CompleteRegistration', { content_name: 'Metas e Objetivos 2027 SJC', value: 197, currency: 'BRL' }, { eventID: id });
     if (alto) px('trackCustom', 'LeadQualificado_SJC', {}, { eventID: id + '-q' });
     var foi = false, segue = function () { if (!foi) { foi = true; setTimeout(vai, 500); } };
@@ -307,7 +322,16 @@ document.addEventListener('DOMContentLoaded', function () {
       .then(function (r) { if (r.ok) { try { localStorage.setItem(CHAVE, JSON.stringify({ em: Date.now() })); } catch (x) {} } segue(); }).catch(segue);
     setTimeout(segue, 4000);
   };
-  window.addEventListener('pageshow', function (e) { if (e.persisted) { enviando = false; $('bt').disabled = false; d.close(); } });
+  function retoma() {
+    var c = lido(), r = $('ret');
+    if (r) r.hidden = !(c && !c.pago && c.em < Date.now() - 60000 && c.em > Date.now() - 15 * 864e5);
+  }
+  if ($('ret')) {
+    $('rtx').onclick = function () { try { localStorage.setItem(CHAVE, JSON.stringify(Object.assign(lido() || {}, { pago: true }))); } catch (e) {} $('ret').hidden = true; };
+    $('rtv').addEventListener('click', function () { ev('inscricao_retomada'); px('trackCustom', 'RetomouInscricao_SJC'); });
+    retoma();
+  }
+  window.addEventListener('pageshow', function (e) { if (e.persisted) { enviando = false; $('bt').disabled = false; d.close(); retoma(); } });
 })();
 </script>
 </body>
