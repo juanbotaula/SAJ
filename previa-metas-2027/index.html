@@ -165,7 +165,7 @@ dialog[open]{position:fixed;inset:0;height:fit-content;z-index:1000}#vl{position
 @media(max-width:900px){dialog[open]{height:100dvh}dialog{width:100%;max-width:none;height:100dvh;max-height:none;margin:0;border-radius:0}.ck2{grid-template-columns:1fr;min-height:0}.vit{padding:22px 22px 24px}.vit>p{display:none}.ing{transform:none;max-width:460px;width:calc(100% - 52px);margin:0 auto 0 0}.ing .a{padding:16px 20px;min-height:0}.ing .nm{margin-top:10px;font-size:1.3rem;min-height:1.12em}.ing .b{padding:14px 20px 16px;font-size:.8rem;gap:10px}.ing .b strong{font-size:.84rem}.frm{padding:26px 22px 30px}.fx{position:fixed;top:14px;right:12px;z-index:3;background:#17345F}}
 @media(prefers-reduced-motion:reduce){.ing{transition:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-
+.sg.s2{text-align:left;margin:16px 0 0}.sg.s2,#e2:not([hidden])~.sg{display:none}#e2:not([hidden])~.sg.s2{display:block}
 section{padding:clamp(60px,8vw,104px) 0}
 .hero .t{min-height:660px;padding:128px 0 50px}
 .hero p{margin:20px 0 28px;font-size:1.16rem;max-width:30em}
@@ -267,7 +267,7 @@ document.addEventListener('DOMContentLoaded', function () {
 });
 </script>
 <div id="vl" hidden></div><dialog id="insc" aria-modal="true" aria-labelledby="t1"><div class="ck2">
-<div class="vit"><div class="ing" id="ing"><div class="a"><small id="st">Prévia do seu ingresso</small><div class="ev">Metas e Objetivos 2027</div><span class="nm v" id="nm">Seu nome aqui</span></div><div class="b"><div><small>Data</small><strong>16 e 17 jan 2027</strong></div><div><small>Local</small><strong>Hotel Monreale</strong></div><div><small>Valor</small><strong>R$ 197</strong></div></div></div><p>O ingresso oficial chega pela Sympla depois do pagamento.</p></div>
+<div class="vit"><div class="ing" id="ing"><div class="a"><small id="st">Prévia do seu ingresso</small><div class="ev">Metas e Objetivos 2027</div><span class="nm v" id="nm">Seu nome aqui</span></div><div class="b"><div><small>Data</small><strong>16 e 17 jan</strong></div><div><small>Local</small><strong>Hotel Monreale</strong></div><div><small>Valor</small><strong>R$ 197</strong></div></div></div><p>O ingresso oficial chega pela Sympla depois do pagamento.</p></div>
 <form class="frm" id="fm" novalidate><button type="button" class="fx" id="fx" aria-label="Fechar">×</button><div class="pg" aria-hidden="true"><i class="on"></i><i id="p2"></i></div>
 <div id="e1"><h2 id="t1">Em nome de quem fica a inscrição?</h2><p>Leva menos de um minuto.</p>
 <label class="l" for="fn">Nome e sobrenome</label><input type="text" id="fn" data-bwignore="true" autocomplete="name" maxlength="80" placeholder="Como no seu documento">
@@ -277,7 +277,7 @@ document.addEventListener('DOMContentLoaded', function () {
 <fieldset><legend>Faturamento mensal da empresa <span style="font-weight:400;color:var(--mute)">(opcional)</span></legend><div class="op"><label><input type="radio" name="fat" value="Até R$ 50 mil"><span>Até R$ 50 mil</span></label><label><input type="radio" name="fat" value="R$ 50 a 100 mil"><span>R$ 50 a 100 mil</span></label><label><input type="radio" name="fat" value="R$ 100 a 500 mil"><span>R$ 100 a 500 mil</span></label><label><input type="radio" name="fat" value="Acima de R$ 500 mil"><span>Acima de R$ 500 mil</span></label><label><input type="radio" name="fat" value="Ainda não tenho empresa"><span>Ainda não tenho empresa</span></label></div></fieldset>
 <label class="ac"><input type="checkbox" id="fa"><span>Aceito receber mensagens da Febracis no WhatsApp sobre este evento. <a href="https://febracis.com/politica-de-privacidade/" target="_blank" rel="noopener">Política de privacidade</a></span></label></div>
 <input class="hp" type="text" id="site" data-bwignore="true" tabindex="-1" autocomplete="off" aria-hidden="true">
-<div class="er" id="er" role="alert"></div><button class="btn" id="bt">Continuar</button><button type="button" class="vt" id="vt" hidden>Voltar</button>
+<p class="sg s2">O pagamento é na Sympla, por Pix, boleto ou cartão em até 12x. Lá aparece um seguro opcional de R$ 21,99. Se não quiser, toque em “Não quero proteção”.</p><div class="er" id="er" role="alert"></div><button class="btn" id="bt">Continuar</button><button type="button" class="vt" id="vt" hidden>Voltar</button>
 <p class="sg">12x de R$ 20,37 ou R$ 197 à vista. A Sympla mostra o total com a taxa antes de você confirmar.</p></form></div></dialog>
 <script>
 (function () {
